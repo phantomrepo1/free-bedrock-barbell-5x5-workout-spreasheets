@@ -14,6 +14,7 @@ Downloadable, formula-ready 5x5 linear progression, 3x5, and **Push/Pull/Legs (P
 If you want automatic weight progression, exact plates-per-side math, and a lock-screen rest timer on the gym floor, grab our free Android app:
 
 Google Play Store: [https://play.google.com/store/apps/details?id=com.bedrockbarbell.app]
+
 Web Companion & 276 Exercise Guides:[https://bedrock-barbell-5x5.web.app/]
 
 ---
