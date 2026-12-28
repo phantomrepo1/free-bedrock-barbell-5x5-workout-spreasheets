@@ -29,7 +29,7 @@ Ridge & Summit:** Intermediate Heavy/Light/Medium and 4-week strength wave progr
 ---
 
 ## ⚙️ How Linear Progression Works
-1. Start Light:** Focus on clean bar path and form.
+1. Start Light:Focus on clean bar path and form.
 2. Add Weight Every Workout: Hit all prescribed reps -> add **+2.5 kg (+5 lb)** next session (**+5 kg / +10 lb** on Deadlift).
 3. **Stall & Deload:** Miss reps -> repeat the weight. Three consecutive misses -> auto-deload by **10%** and build back up.
 
